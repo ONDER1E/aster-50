@@ -37,7 +37,7 @@ To contribute to this project, please follow these basic steps:
 
 1. **Clone the Repo:**
 ```bash
-git clone [https://github.com/](https://github.com/)[your-username]/[repo-name].git
+git clone [https://github.com/ONDER1E/aster-50](https://github.com/ONDER1E/aster-50)
 ```
  2. **Create a Branch:** Always work on a branch for specific tasks.
    ```bash
