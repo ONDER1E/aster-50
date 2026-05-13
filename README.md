@@ -36,13 +36,11 @@
 To contribute to this project, please follow these basic steps:
 
 1. **Clone the Repo:**
-```bash
 git clone [https://github.com/ONDER1E/aster-50](https://github.com/ONDER1E/aster-50)
-```
  2. **Create a Branch:** Always work on a branch for specific tasks.
-   ```bash
-   git checkout -b feature/add-wiring-diagram
-   ```
+```bash
+git checkout -b feature/add-wiring-diagram
+```
 3. **Commit Habits:** Keep messages clear and descriptive, use following tags: fix:, refactor:, chore:, feat:, docs:.
 4. **Submit a PR:** Push your branch and open a **Pull Request** for review.
 
